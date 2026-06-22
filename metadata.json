@@ -1,0 +1,6 @@
+{
+  "name": "DM Flow",
+  "description": "The official DesignMastery_Lab premium workspace for team operations, featuring project management, resource sharing, team chat, custom badge creators, and dashboard analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
